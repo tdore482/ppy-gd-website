@@ -1980,3 +1980,232 @@ body.menu-open {
         height: 35px;
     }
 }
+/* =========================
+   Modern Footer Styles
+========================= */
+
+.modern-footer {
+    background-color: #222; /* Slightly darker than generic grey */
+    color: #f4f4f4;
+    padding-top: 80px;
+    font-size: 0.95rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Add a colored top border for visual pop */
+.modern-footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: var(--purple-gradient);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5% 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+/* Column Styles */
+.footer-col h3 {
+    color: white;
+    font-size: 1.8em;
+    text-align: left;
+    margin-bottom: 20px;
+    font-style: normal; /* Override the italic from global h3 */
+}
+
+.footer-col h4 {
+    color: var(--secondary-color);
+    font-size: 1.2em;
+    margin-bottom: 25px;
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-col h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 40px;
+    height: 2px;
+    background-color: var(--primary-color);
+}
+
+.footer-about {
+    line-height: 1.8;
+    color: #bbb;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+/* Social Icons Update */
+.modern-footer .social-icons {
+    justify-content: flex-start; /* Align left */
+    gap: 15px;
+}
+
+.modern-footer .social-icons a {
+    background: rgba(255, 255, 255, 0.1);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.modern-footer .social-icons a:hover {
+    background: var(--primary-color);
+    color: white;
+    transform: translateY(-5px);
+    border-color: var(--secondary-color);
+}
+
+/* Links Styling */
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #bbb;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: var(--secondary-color);
+    transform: translateX(5px); /* Slide effect */
+}
+
+/* Contact List */
+.contact-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    color: #bbb;
+}
+
+.contact-list i {
+    color: var(--primary-color);
+    margin-right: 15px;
+    font-size: 1.1em;
+    margin-top: 5px;
+}
+
+/* Newsletter Form */
+.newsletter-form {
+    position: relative;
+    margin-top: 20px;
+}
+
+.newsletter-form input {
+    width: 100%;
+    padding: 15px;
+    padding-right: 50px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    color: white;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.newsletter-form input:focus {
+    border-color: var(--secondary-color);
+}
+
+.newsletter-form button {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    height: 40px; /* Fits inside input */
+    width: 40px;
+    background: var(--primary-color);
+    border: none;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.newsletter-form button:hover {
+    background: var(--secondary-color);
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    background: #1a1a1a;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.copyright p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #888;
+}
+
+/* Back to Top Button Update */
+.back-to-top {
+    /* Uses existing styles but refined for footer placement */
+    padding: 8px 20px;
+    font-size: 0.85em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr; /* Stack vertically */
+        text-align: center; /* Center align for mobile */
+    }
+
+    .footer-col h3, 
+    .footer-col h4, 
+    .footer-about {
+        text-align: center;
+    }
+
+    .footer-col h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .modern-footer .social-icons {
+        justify-content: center;
+    }
+
+    .contact-list li {
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
