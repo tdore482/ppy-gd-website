@@ -1,128 +1,274 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Passion and Purpose for Youth</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us - Passion and Purpose for Youth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Hanken+Grotesk:wght@400;500&amp;family=JetBrains+Mono&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#683d00",
+                        "surface-container-high": "#e8e8e8",
+                        "on-surface": "#1a1c1c",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e2e2e2",
+                        "inverse-primary": "#c8c6c5",
+                        "primary-fixed": "#e5e2e1",
+                        "on-primary-container": "#858383",
+                        "outline-variant": "#c4c7c7",
+                        "tertiary-fixed": "#ffdcbc",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "error": "#ba1a1a",
+                        "surface": "#f9f9f9",
+                        "secondary-fixed-dim": "#72d7ca",
+                        "secondary-fixed": "#8ff4e6",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#2c1700",
+                        "primary": "#000000",
+                        "outline": "#747878",
+                        "surface-variant": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "on-secondary-container": "#007167",
+                        "tertiary-fixed-dim": "#fbb973",
+                        "on-primary-fixed-variant": "#474746",
+                        "on-primary-fixed": "#1c1b1b",
+                        "surface-container": "#eeeeee",
+                        "surface-container-low": "#f3f3f3",
+                        "inverse-on-surface": "#f1f1f1",
+                        "tertiary": "#000000",
+                        "secondary-container": "#8ff4e6",
+                        "on-tertiary-fixed": "#2c1700",
+                        "primary-container": "#1c1b1b",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "secondary": "#006a61",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#444748",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#b07838",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#005049",
+                        "surface-tint": "#5f5e5e",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1a1c1c",
+                        "on-secondary-fixed": "#00201d",
+                        "surface-bright": "#f9f9f9",
+                        "inverse-surface": "#2f3131"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-xl": "120px",
+                        "stack-md": "64px",
+                        "gutter": "24px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Hanken Grotesk", "sans-serif"],
+                        "label": ["JetBrains Mono", "monospace"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Hanken Grotesk', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .label-text { font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.1em; }
+        
+        .asymmetric-mask {
+            clip-path: polygon(0 15%, 100% 0, 100% 85%, 0 100%);
+        }
+        .asymmetric-mask-alt {
+            clip-path: polygon(10% 0, 100% 10%, 90% 100%, 0 90%);
+        }
+    </style>
 </head>
-<body>
-    <header>
-        <nav>
-            <div class="logo">
-                <img src="Images/logo.png" alt="Logo">
-            </div>
-            <ul class="nav-links">
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="about.html">ABOUT</a></li>
-                <li><a href="ourwork.html">OUR WORK</a></li>
-                <li><a href="contact.html">CONTACT</a></li>
-            </ul>
-            <button class="donate-btn">DONATE</button>
-            <div class="burger">
-                <div class="line1"></div>
-                <div class="line2"></div>
-                <div class="line3"></div>
-            </div>
-        </nav>
-    </header>
-
-    <main class="about-page">
-        <section class="about-hero-main">
-            <div class="hero-content">
-                <h1>The Heart of Our Mission</h1>
-                <p>We are a youth-led initiative dedicated to creating a world where every young person can thrive.</p>
-            </div>
-        </section>
-
-        <section class="about-story-section section-padding">
-            <div class="about-story-grid animate-on-scroll">
-                <div class="about-story-image">
-                    <img src="Images/about1.jpg" alt="Youth collaborating">
-                </div>
-                <div class="about-story-text">
-                    <h2>Our Story</h2>
-                    <p>
-                        Passion and purpose for youth is a small voluntary group whereby we equip youth with the skills and confidence needed to thrive in taking part in issues affecting their communities , and to be able to led in decision making .
-                    </p>
-                    <p>
-                        Our holistic empowerment model prioritises Equitable Education Access and emotional well-being for every child  , whilst providing tangible and actionable steps we target girls in marginalized communities and vulnerable children  in rural communities . We are also supported by a wonderful network of mentors who provide subject, skill, and background specific expertise.
-                    </p>
-                </div>
-            </div>
-        </section>
-        
-        <section class="mission-vision-section">
-            <div class="mission-vision-container section-padding">
-                <div class="vision-box animate-on-scroll">
-                    <i class="fas fa-eye"></i>
-                    <h3>Our Vision</h3>
-                    <p>To maximize the potential of Youth to drive the transformative change in their communities through education ensuring every boy and girl has equal access to education, retention and completion. Support Menstrual hygiene and well-being especially for a girl child fostering communities where every Child has access to quality learning and holistic wellbeing.</p>
-                </div>
-                <div class="mission-box animate-on-scroll">
-                    <i class="fas fa-bullseye"></i>
-                    <h3>Our Mission</h3>
-                    <p>To harness the passion and purpose of youth to be able to take part in their communities bringing change to current challenges faced by girls in marginalized communities and Vulnerable Children in remote areas by providing Education resources to ensure access consistent schooling and emotional support through innovative programs, partnerships and advocacy. Driving lasting impact and positive change in the communities and beyond.</p>
-                </div>
-            </div>
-        </section>
-        
-        <section class="founder-section-refined section-padding">
-            <h2 class="section-title animate-on-scroll">Meet Our Founder</h2>
-            <div class="founder-grid-refined animate-on-scroll">
-                <div class="founder-image-refined">
-                    <div class="founder-bg-shape"></div>
-                    <img src="Images/founder1.jpg" alt="Founder Agness Msango">
-                </div>
-                <div class="founder-text-refined">
-                    <h3>Agness Msango</h3>
-                    <!--<h4>Education & Mental Health Activist</h4>-->
-                    <p>
-                        Passion and Purpose for youth was founded by Agness Msango.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <section class="core-values-section section-padding">
-            <h2 class="section-title animate-on-scroll">Our Core Values</h2>
-            <div class="values-container">
-                <div class="value-card animate-on-scroll">
-                    <i class="fas fa-fist-raised"></i>
-                    <h4>Empowerment</h4>
-                    <p>We equip youth with skills and confidence.</p>
-                </div>
-                <div class="value-card animate-on-scroll">
-                    <i class="fas fa-hand-holding-heart"></i>
-                    <h4>Integrity</h4>
-                    <p>We act with honesty and transparency.</p>
-                </div>
-                <div class="value-card animate-on-scroll">
-                    <i class="fas fa-users"></i>
-                    <h4>Inclusivity</h4>
-                    <p>We embrace diversity and ensure equal opportunity.</p>
-                </div>
-                <div class="value-card animate-on-scroll">
-                    <i class="fas fa-lightbulb"></i>
-                    <h4>Innovation</h4>
-                    <p>We seek creative solutions to complex challenges.</p>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="social-icons">
-          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-        </div>
-        <button class="back-to-top" onclick="scrollToTop()">BACK TO TOP</button>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<body class="bg-surface text-on-surface">
+<header class="sticky top-0 z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant">
+<nav class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop h-20 flex items-center justify-between">
+<div class="logo">
+<img alt="Logo" class="h-8" src="Images/logo.png"/>
+</div>
+<ul class="hidden md:flex gap-8 label-text text-sm font-medium">
+<li><a class="hover:text-secondary transition-colors" href="index.html">HOME</a></li>
+<li><a class="text-secondary" href="about.html">ABOUT</a></li>
+<li><a class="hover:text-secondary transition-colors" href="ourwork.html">OUR WORK</a></li>
+<li><a class="hover:text-secondary transition-colors" href="contact.html">CONTACT</a></li>
+</ul>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-white px-6 py-2 rounded-lg label-text text-xs font-bold hover:bg-secondary transition-all">DONATE</button>
+<button class="md:hidden">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[60vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Background" class="w-full h-full object-cover opacity-20 grayscale" src="Images/story.jpg"/>
+</div>
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<p class="label-text text-secondary mb-4">OUR STORY</p>
+<h1 class="text-5xl md:text-8xl font-semibold tracking-tighter leading-none mb-6">
+                    The Heart of <br/>Our Mission
+                </h1>
+<p class="text-xl md:text-2xl max-w-2xl text-on-surface-variant leading-relaxed">
+                    We are a youth-led initiative dedicated to creating a world where every young person can thrive.
+                </p>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="py-stack-xl">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="asymmetric-mask overflow-hidden bg-surface-container-high aspect-[4/5]">
+<img alt="Youth collaborating" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" src="Images/about1.jpg"/>
+</div>
+</div>
+<div class="space-y-8">
+<h2 class="text-4xl md:text-5xl font-medium tracking-tight">Equipping the next generation.</h2>
+<div class="space-y-6 text-lg text-on-surface-variant leading-relaxed">
+<p>
+                                Passion and Purpose for youth is a small voluntary group whereby we equip youth with the skills and confidence needed to thrive in taking part in issues affecting their communities, and to be able to lead in decision making.
+                            </p>
+<p>
+                                Our holistic empowerment model prioritises Equitable Education Access and emotional well-being for every child, whilst providing tangible and actionable steps. We target girls in marginalized communities and vulnerable children in rural communities.
+                            </p>
+<p>
+                                Supported by a wonderful network of mentors, we provide subject, skill, and background-specific expertise to ensure lasting impact.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Vision Callout (Mint Background) -->
+<section class="bg-secondary-container py-stack-xl">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid md:grid-cols-2 gap-12 md:gap-24">
+<div class="space-y-6">
+<span class="material-symbols-outlined text-4xl text-on-secondary-container">visibility</span>
+<h3 class="text-3xl font-semibold">Our Vision</h3>
+<p class="text-lg text-on-secondary-container/80 leading-relaxed">
+                            To maximize the potential of Youth to drive the transformative change in their communities through education ensuring every boy and girl has equal access to education, retention and completion. Fostering communities where every child has access to quality learning and holistic well-being.
+                        </p>
+</div>
+<div class="space-y-6">
+<span class="material-symbols-outlined text-4xl text-on-secondary-container">ads_click</span>
+<h3 class="text-3xl font-semibold">Our Mission</h3>
+<p class="text-lg text-on-secondary-container/80 leading-relaxed">
+                            To harness the passion and purpose of youth to be able to take part in their communities bringing change to current challenges faced by girls in marginalized communities and vulnerable children in remote areas by providing education resources and emotional support through innovative programs.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Meet Our Founder -->
+<section class="py-stack-xl">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row-reverse gap-16 items-center">
+<div class="w-full md:w-1/2">
+<div class="asymmetric-mask-alt overflow-hidden bg-surface-container-high aspect-square max-w-md mx-auto">
+<img alt="Founder Agness Msango" class="w-full h-full object-cover" src="Images/founder1.jpg"/>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<p class="label-text text-secondary mb-4">LEADERSHIP</p>
+<h2 class="text-4xl md:text-6xl font-medium tracking-tight mb-8">Meet Our Founder</h2>
+<div class="space-y-6">
+<h3 class="text-2xl font-semibold">Agness Msango</h3>
+<p class="text-lg text-on-surface-variant leading-relaxed italic">
+                                "Passion and Purpose for youth was founded with a single belief: that the energy and insight of our youth can solve the world's most pressing challenges if given the right tools."
+                            </p>
+<p class="text-on-surface-variant">
+                                Agness is a dedicated advocate for education and mental health, focusing her efforts on empowering those in the most marginalized sectors of society.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Values Section -->
+<section class="py-stack-xl bg-surface-container-low">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-medium tracking-tight">Our Core Values</h2>
+</div>
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-surface p-8 border border-outline-variant rounded-xl group hover:border-primary transition-all">
+<div class="w-12 h-12 bg-surface-container-high flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<h4 class="text-xl font-semibold mb-4">Empowerment</h4>
+<p class="text-on-surface-variant">We equip youth with skills and confidence to lead.</p>
+</div>
+<div class="bg-surface p-8 border border-outline-variant rounded-xl group hover:border-primary transition-all">
+<div class="w-12 h-12 bg-surface-container-high flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<h4 class="text-xl font-semibold mb-4">Integrity</h4>
+<p class="text-on-surface-variant">We act with honesty and complete transparency.</p>
+</div>
+<div class="bg-surface p-8 border border-outline-variant rounded-xl group hover:border-primary transition-all">
+<div class="w-12 h-12 bg-surface-container-high flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">group</span>
+</div>
+<h4 class="text-xl font-semibold mb-4">Inclusivity</h4>
+<p class="text-on-surface-variant">We embrace diversity and ensure equal opportunity.</p>
+</div>
+<div class="bg-surface p-8 border border-outline-variant rounded-xl group hover:border-primary transition-all">
+<div class="w-12 h-12 bg-surface-container-high flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<h4 class="text-xl font-semibold mb-4">Innovation</h4>
+<p class="text-on-surface-variant">Creative solutions to complex social challenges.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Style CTA -->
+<section class="bg-secondary-container py-24">
+<div class="max-w-[800px] mx-auto px-margin-mobile text-center">
+<h2 class="text-3xl md:text-5xl font-medium tracking-tight mb-8">Join our newsletter to stay up to date</h2>
+<form class="flex flex-col md:flex-row gap-4 mb-6">
+<input class="flex-grow bg-white border-none px-6 py-4 rounded-lg focus:ring-2 focus:ring-secondary" placeholder="Email address" type="email"/>
+<button class="bg-surface-container-high text-on-surface px-8 py-4 rounded-lg label-text font-bold hover:bg-primary hover:text-white transition-all" type="submit">SIGN UP</button>
+</form>
+<div class="flex items-start gap-3 justify-center">
+<input class="mt-1 border-on-secondary-container text-secondary focus:ring-secondary rounded" id="terms" type="checkbox"/>
+<label class="text-xs label-text text-on-secondary-container/70 text-left" for="terms">
+                        I AGREE TO RECEIVE MARKETING COMMUNICATIONS FROM PASSION AND PURPOSE FOR YOUTH.
+                    </label>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-primary text-white py-16">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="label-text text-sm">© 2024 PASSION &amp; PURPOSE FOR YOUTH</div>
+<div class="flex gap-8">
+<a class="hover:text-secondary transition-colors" href="#"><i class="fab fa-facebook-f text-xl"></i></a>
+<a class="hover:text-secondary transition-colors" href="#"><i class="fab fa-instagram text-xl"></i></a>
+<a class="hover:text-secondary transition-colors" href="#"><i class="fab fa-twitter text-xl"></i></a>
+</div>
+<button class="label-text text-sm border-b border-white hover:border-secondary hover:text-secondary transition-all" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">BACK TO TOP</button>
+</div>
+</footer>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+</body></html>

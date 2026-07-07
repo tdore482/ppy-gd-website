@@ -1,119 +1,272 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Work - Passion and Purpose for Youth</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Work - Passion and Purpose for Youth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=JetBrains+Mono&amp;family=Hanken+Grotesk:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-fixed-variant": "#683d00",
+                        "surface-container-high": "#e8e8e8",
+                        "on-surface": "#1a1c1c",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e2e2e2",
+                        "inverse-primary": "#c8c6c5",
+                        "primary-fixed": "#e5e2e1",
+                        "on-primary-container": "#858383",
+                        "outline-variant": "#c4c7c7",
+                        "tertiary-fixed": "#ffdcbc",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "error": "#ba1a1a",
+                        "surface": "#f9f9f9",
+                        "secondary-fixed-dim": "#72d7ca",
+                        "secondary-fixed": "#8ff4e6",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#2c1700",
+                        "primary": "#000000",
+                        "outline": "#747878",
+                        "surface-variant": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "on-secondary-container": "#007167",
+                        "tertiary-fixed-dim": "#fbb973",
+                        "on-primary-fixed-variant": "#474746",
+                        "on-primary-fixed": "#1c1b1b",
+                        "surface-container": "#eeeeee",
+                        "surface-container-low": "#f3f3f3",
+                        "inverse-on-surface": "#f1f1f1",
+                        "tertiary": "#000000",
+                        "secondary-container": "#8ff4e6",
+                        "on-tertiary-fixed": "#2c1700",
+                        "primary-container": "#1c1b1b",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "secondary": "#006a61",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#444748",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#b07838",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#005049",
+                        "surface-tint": "#5f5e5e",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1a1c1c",
+                        "on-secondary-fixed": "#00201d",
+                        "surface-bright": "#f9f9f9",
+                        "inverse-surface": "#2f3131"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "custom": "24px"
+                    },
+                    spacing: {
+                        "stack-xl": "120px",
+                        "stack-md": "64px",
+                        "gutter": "24px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "20px"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Hanken Grotesk", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+        }
+        .display-xl {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(48px, 8vw, 80px);
+            line-height: 1.1;
+            letter-spacing: -0.04em;
+            font-weight: 600;
+        }
+        .label-sm {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            line-height: 1.4;
+            letter-spacing: 0.1em;
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+        .headline-lg {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 32px;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            font-weight: 500;
+        }
+        @media (min-width: 1024px) {
+            .headline-lg {
+                font-size: 48px;
+            }
+        }
+        .image-frame {
+            border-radius: 24px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            transition: transform 0.5s ease;
+        }
+        .image-frame:hover img {
+            transform: scale(1.05);
+        }
+        .image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+    </style>
 </head>
-<body>
-    <header>
-        <nav>
-            <div class="logo">
-                <img src="Images/logo.png" alt="Logo">
-            </div>
-            <ul class="nav-links">
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="about.html">ABOUT</a></li>
-                <li><a href="ourwork.html">OUR WORK</a></li>
-                <li><a href="contact.html">CONTACT</a></li>
-            </ul>
-            <button class="donate-btn">DONATE</button>
-            <div class="burger">
-                <div class="line1"></div>
-                <div class="line2"></div>
-                <div class="line3"></div>
-            </div>
-        </nav>
-    </header>
-
-    <main class="our-work-page">
-        <section class="work-hero">
-            <div class="hero-content">
-                <h1>How We Create Change</h1>
-                <p>Explore our key initiatives designed to empower youth and build a brighter future for every child.</p>
-            </div>
-        </section>
-
-        <section class="work-initiatives section-padding">
-            <div class="work-item animate-on-scroll">
-                <div class="work-image">
-                    <img src="Images/EDU.jpg" alt="Quality Education">
-                </div>
-                <div class="work-text">
-                    <h2>Quality Education & Girls’ Empowerment</h2>
-                    <p>We advocate for inclusive learning opportunities, ensuring girls and students from underrepresented backgrounds have the resources and support to excel through mentorship programs and material support.</p>
-                </div>
-            </div>
-
-            <div class="work-item reverse animate-on-scroll">
-                <div class="work-image">
-                    <img src="Images/YSL.jpg" alt="Youth Self-Development">
-                </div>
-                <div class="work-text">
-                    <h2>Youth Self-Development</h2>
-                    <p>Equip young people with skills, confidence, and opportunities to become changemakers.
-                        <br>• Leadership training workshops
-                        <br>• Mentorship programs
-                        <br>• Youth-led community projects
-                        <br>• Entrepreneurship and innovation hubs
+<body class="bg-surface text-on-surface selection:bg-secondary-container">
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant">
+<nav class="max-w-[1440px] mx-auto px-margin-mobile lg:px-margin-desktop h-20 flex items-center justify-between">
+<div class="logo">
+<img alt="Logo" class="h-8" src="Images/logo.png"/>
+</div>
+<ul class="hidden md:flex items-center gap-10">
+<li><a class="label-sm hover:text-secondary transition-colors" href="index.html">HOME</a></li>
+<li><a class="label-sm hover:text-secondary transition-colors" href="about.html">ABOUT</a></li>
+<li><a class="label-sm text-secondary" href="ourwork.html">OUR WORK</a></li>
+<li><a class="label-sm hover:text-secondary transition-colors" href="contact.html">CONTACT</a></li>
+</ul>
+<div class="flex items-center gap-6">
+<button class="label-sm px-6 py-2 border border-primary hover:bg-primary hover:text-white transition-all rounded-full">DONATE</button>
+<button class="md:hidden text-primary">
+<i class="fa-solid fa-bars-staggered text-2xl"></i>
+</button>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-stack-xl">
+<!-- Hero Section -->
+<section class="max-w-[1440px] mx-auto px-margin-mobile lg:px-margin-desktop mb-24">
+<div class="max-w-4xl">
+<span class="label-sm text-outline block mb-6">Our Impact</span>
+<h1 class="display-xl mb-8">How We Create Change</h1>
+<p class="text-xl lg:text-2xl text-on-surface-variant leading-relaxed max-w-2xl">
+                    Explore our key initiatives designed to empower youth and build a brighter future for every child through intentional, sustainable action.
+                </p>
+</div>
+</section>
+<!-- Initiatives Grid -->
+<section class="max-w-[1440px] mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter gap-y-16">
+<div class="group">
+<div class="image-frame mb-8">
+<img alt="Quality Education" src="Images/EDU.jpg"/>
+</div>
+<div class="flex flex-col gap-4">
+<span class="label-sm text-outline">Education &amp; Empowerment</span>
+<h2 class="headline-lg">Quality Education &amp; Girls’ Empowerment</h2>
+<p class="text-body-md text-on-surface-variant max-w-lg">
+                            We advocate for inclusive learning opportunities, ensuring girls and students from underrepresented backgrounds have the resources and support to excel through mentorship programs and material support.
+                        </p>
+</div>
+</div>
+<div class="group">
+<div class="image-frame mb-8">
+<img alt="Youth Self-Development" src="Images/YSL.jpg"/>
+</div>
+<div class="flex flex-col gap-4">
+<span class="label-sm text-outline">Skill Building</span>
+<h2 class="headline-lg">Youth Self-Development</h2>
+<p class="text-body-md text-on-surface-variant max-w-lg">
+                            Equip young people with skills, confidence, and opportunities to become changemakers through leadership training, mentorship, and youth-led projects.
+                        </p>
+</div>
+</div>
+<div class="group">
+<div class="image-frame mb-8">
+<img alt="Equitable Education Access" src="Images/ECL.jpg"/>
+</div>
+<div class="flex flex-col gap-4">
+<span class="label-sm text-outline">Access</span>
+<h2 class="headline-lg">Equitable Education Access</h2>
+<p class="text-body-md text-on-surface-variant max-w-lg">
+                            Our goal is to ensure all children and youth, regardless of background, have access to quality education through school sponsorships, learning materials, and advocacy.
+                        </p>
+</div>
+</div>
+<div class="group">
+<div class="image-frame mb-8">
+<img alt="Mental Health Awareness" src="Images/MH.jpg"/>
+</div>
+<div class="flex flex-col gap-4">
+<span class="label-sm text-outline">Well-being</span>
+<h2 class="headline-lg">Mental Health &amp; Psychosocial Support</h2>
+<p class="text-body-md text-on-surface-variant max-w-lg">
+                            Promoting emotional resilience and support among vulnerable populations through workshops, menstrual hygiene education, and essential supplies.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Modern CTA Section -->
+<section class="mt-stack-xl max-w-[1440px] mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="bg-secondary-container rounded-[40px] p-12 lg:p-24 relative overflow-hidden flex flex-col items-center text-center">
+<div class="relative z-10 max-w-3xl">
+<h2 class="display-xl text-on-secondary-container mb-8">Join Our Mission</h2>
+<p class="text-xl lg:text-2xl text-on-secondary-container/80 mb-12">
+                        Your support can help us reach more young people. Get involved today and make a lasting impact.
                     </p>
-                    
-                </div>
-            </div>
+<a class="inline-flex items-center justify-center px-10 py-5 bg-primary text-white label-sm rounded-full hover:bg-on-surface-variant transition-all group" href="contact.html">
+                        Get Involved
+                        <i class="fa-solid fa-arrow-right ml-3 group-hover:translate-x-1 transition-transform"></i>
+</a>
+</div>
+<div class="absolute -bottom-24 -right-24 w-96 h-96 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="absolute -top-24 -left-24 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+</div>
+</section>
+</main>
+<footer class="border-t border-outline-variant py-12">
+<div class="max-w-[1440px] mx-auto px-margin-mobile lg:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex gap-6">
+<a aria-label="Facebook" class="w-10 h-10 flex items-center justify-center rounded-full border border-outline-variant hover:border-primary transition-colors" href="#"><i class="fab fa-facebook-f text-sm"></i></a>
+<a aria-label="Instagram" class="w-10 h-10 flex items-center justify-center rounded-full border border-outline-variant hover:border-primary transition-colors" href="#"><i class="fab fa-instagram text-sm"></i></a>
+<a aria-label="Twitter" class="w-10 h-10 flex items-center justify-center rounded-full border border-outline-variant hover:border-primary transition-colors" href="#"><i class="fab fa-twitter text-sm"></i></a>
+</div>
+<button class="label-sm group flex items-center gap-2" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                BACK TO TOP
+                <i class="fa-solid fa-arrow-up text-[10px] group-hover:-translate-y-1 transition-transform"></i>
+</button>
+</div>
+</footer>
+<script>
+        // Simple scroll animation observer
+        const observerOptions = {
+            threshold: 0.1
+        };
 
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
 
-            <div class="work-item animate-on-scroll">
-                <div class="work-image">
-                    <img src="Images/ECL.jpg" alt="Every Child Learns">
-                </div>
-                <div class="work-text">
-                    <h2>Equitable Education Accesss</h2>
-                    <p>Goal: Ensure all children and youth, regardless of background, have access to quality education.</p> <br>
-                    <p>
-                        • School sponsorships
-                        <br>
-                        • Learning materials and digital access programs
-                        <br>
-                        • Advocacy for inclusive education policies
-                    </p>
-                </div>
-            </div>
-            
-            <div class="work-item reverse animate-on-scroll">
-                 <div class="work-image">
-                    <img src="Images/MH.jpg" alt="Mental Health Awareness">
-                </div>
-                <div class="work-text">
-                    <h2>Mental Health and Psychosocial Support</h2>
-                    <p>Goal: Promote emotional well-being and resilience, especially among vulnerable populations. 
-                        <br>
-                        <br>•  ⁠Conduct workshops to teach girls (and boys) about menstruation, hygiene, and breaking taboos.
-                        <br>• ⁠Distribute reusable or disposable pads.
-                    </p>    
-                </div>
-            </div>
-        </section>
-
-        <section class="cta-section">
-            <h2>Join Our Mission</h2>
-            <p>Your support can help us reach more young people. Get involved today and make a lasting impact.</p>
-            <a href="contact.html" class="btn-primary">Get Involved</a>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="social-icons">
-          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-        </div>
-        <button class="back-to-top" onclick="scrollToTop()">BACK TO TOP</button>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+        document.querySelectorAll('.group').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

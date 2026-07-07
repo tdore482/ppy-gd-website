@@ -1,143 +1,322 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Passion and Purpose for Youth on Global Development</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Passion and Purpose | Youth on Global Development</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Hanken+Grotesk:wght@400;500&amp;family=JetBrains+Mono&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-fixed-variant": "#683d00",
+                        "surface-container-high": "#e8e8e8",
+                        "on-surface": "#1a1c1c",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e2e2e2",
+                        "inverse-primary": "#c8c6c5",
+                        "primary-fixed": "#e5e2e1",
+                        "on-primary-container": "#858383",
+                        "outline-variant": "#c4c7c7",
+                        "tertiary-fixed": "#ffdcbc",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "error": "#ba1a1a",
+                        "surface": "#f9f9f9",
+                        "secondary-fixed-dim": "#72d7ca",
+                        "secondary-fixed": "#8ff4e6",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#2c1700",
+                        "primary": "#000000",
+                        "outline": "#747878",
+                        "surface-variant": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "on-secondary-container": "#007167",
+                        "tertiary-fixed-dim": "#fbb973",
+                        "on-primary-fixed-variant": "#474746",
+                        "on-primary-fixed": "#1c1b1b",
+                        "surface-container": "#eeeeee",
+                        "surface-container-low": "#f3f3f3",
+                        "inverse-on-surface": "#f1f1f1",
+                        "tertiary": "#000000",
+                        "secondary": "#006a61",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#444748",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#b07838",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#005049",
+                        "surface-tint": "#5f5e5e",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1a1c1c",
+                        "on-secondary-fixed": "#00201d",
+                        "surface-bright": "#f9f9f9",
+                        "inverse-surface": "#2f3131"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "asymmetric": "160px 40px 160px 40px"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Hanken Grotesk", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Hanken Grotesk', sans-serif; background-color: #f9f9f9; color: #1a1c1c; }
+        h1, h2, h3, .nav-link { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .label-sm { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; }
+        .asymmetric-clip { border-radius: 80px 10px 80px 10px; overflow: hidden; }
+        .asymmetric-clip-alt { border-radius: 10px 80px 10px 80px; overflow: hidden; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('Images/hero.jpg') center/cover no-repeat; }
+        .nav-item::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 1px; background: currentColor; transition: width 0.3s ease; }
+        .nav-item:hover::after { width: 100%; }
+    </style>
 </head>
-<body>
-    <header>
-        <nav>
-            <div class="logo">
-                <img src="Images/logo.png" alt="Logo">
+<body class="bg-surface selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30">
+<nav class="max-w-[1440px] mx-auto px-6 lg:px-10 py-5 flex items-center justify-between">
+<div class="flex items-center gap-12">
+<a class="text-2xl font-bold tracking-tighter leading-none" href="index.html">
+                    PASSION<br/>&amp; PURPOSE
+                </a>
+<ul class="hidden lg:flex items-center gap-8 label-sm">
+<li><a class="nav-item relative font-medium" href="index.html">HOME</a></li>
+<li><a class="nav-item relative font-medium" href="about.html">ABOUT</a></li>
+<li><a class="nav-item relative font-medium" href="ourwork.html">OUR WORK</a></li>
+<li><a class="nav-item relative font-medium" href="contact.html">CONTACT</a></li>
+</ul>
+</div>
+<div class="flex items-center gap-6">
+<button class="hidden sm:block px-6 py-2 border border-primary text-primary label-sm hover:bg-primary hover:text-on-primary transition-colors">
+                    DONATE
+                </button>
+<div class="lg:hidden cursor-pointer flex flex-col gap-1.5 w-6">
+<span class="block w-full h-0.5 bg-primary"></span>
+<span class="block w-3/4 h-0.5 bg-primary ml-auto"></span>
+</div>
+</div>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="px-6 lg:px-10 py-12 lg:py-24">
+<div class="max-w-[1440px] mx-auto grid lg:grid-cols-2 gap-12 items-center">
+<div class="order-2 lg:order-1">
+<p class="label-sm text-secondary mb-6">Empowering the Future</p>
+<h1 class="text-6xl lg:text-8xl font-bold tracking-tight leading-[0.9] mb-8">
+                        Passion and <br/>Purpose
+                    </h1>
+<p class="text-2xl lg:text-3xl text-on-surface-variant font-medium max-w-xl">
+                        for Youth on <span class="text-primary underline decoration-secondary-fixed-dim decoration-4 underline-offset-4">Global Development</span>
+</p>
+</div>
+<div class="order-1 lg:order-2">
+<div class="asymmetric-clip aspect-[4/3] bg-surface-container-high relative">
+<img alt="Youth" class="w-full h-full object-cover" src="Images/HERO.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Work Section -->
+<section class="bg-surface-container-low py-24 lg:py-32 px-6 lg:px-10" id="what-we-do">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<p class="label-sm text-on-tertiary-container mb-4">Core Initiatives</p>
+<h2 class="text-4xl lg:text-5xl font-semibold">OUR WORK</h2>
+</div>
+<a class="label-sm border-b border-primary pb-1 hover:text-secondary hover:border-secondary transition-colors" href="ourwork.html">VIEW ALL PROGRAMMES</a>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="group cursor-pointer">
+<div class="asymmetric-clip-alt aspect-square mb-6 overflow-hidden bg-surface-container-highest">
+<img alt="Youth in Action" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="Images/WD1.jpg"/>
+</div>
+<h3 class="text-xl font-bold mb-3">Equitable Education Access</h3>
+<p class="text-on-surface-variant mb-6 leading-relaxed">We advocate for inclusive learning opportunities and support girls and students from underrepresented backgrounds.</p>
+<button class="label-sm flex items-center gap-2 group/btn">
+                            READ MORE <i class="fas fa-arrow-right text-[10px] group-hover/btn:translate-x-1 transition-transform"></i>
+</button>
+</div>
+<div class="group cursor-pointer">
+<div class="asymmetric-clip aspect-square mb-6 overflow-hidden bg-surface-container-highest">
+<img alt="Youth for Development" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="Images/WD2.jpg"/>
+</div>
+<h3 class="text-xl font-bold mb-3">Youth Empowerment &amp; Leadership</h3>
+<p class="text-on-surface-variant mb-6 leading-relaxed">We equip young people with skills, confidence, and opportunities to become changemakers.</p>
+<button class="label-sm flex items-center gap-2 group/btn">
+                            READ MORE <i class="fas fa-arrow-right text-[10px] group-hover/btn:translate-x-1 transition-transform"></i>
+</button>
+</div>
+<div class="group cursor-pointer">
+<div class="asymmetric-clip-alt aspect-square mb-6 overflow-hidden bg-surface-container-highest">
+<img alt="Mental Health Awareness" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="Images/WD3.jpg"/>
+</div>
+<h3 class="text-xl font-bold mb-3">Mental Health Awareness &amp; Psychosocial Support</h3>
+<p class="text-on-surface-variant mb-6 leading-relaxed">We promote emotional resilience and support young people in remote communities.</p>
+<button class="label-sm flex items-center gap-2 group/btn">
+                            READ MORE <i class="fas fa-arrow-right text-[10px] group-hover/btn:translate-x-1 transition-transform"></i>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Vision & Mission Section -->
+<section class="py-24 lg:py-32 px-6 lg:px-10 overflow-hidden">
+<div class="max-w-[1440px] mx-auto grid lg:grid-cols-2 gap-24 lg:gap-32">
+<div>
+<p class="label-sm text-on-tertiary-container mb-6">The Future We See</p>
+<h2 class="text-4xl font-semibold mb-8">VISION</h2>
+<p class="text-2xl lg:text-3xl leading-snug font-medium text-on-surface italic border-l-4 border-on-tertiary-container pl-8">
+                        "To maximize the potential of Youth to drive transformative change through education ensuring equal access, retention, and completion."
+                    </p>
+<p class="mt-8 text-on-surface-variant leading-relaxed">
+                        Support menstrual hygiene and well-being, especially for girls, fostering communities where every child has access to quality learning and holistic well-being.
+                    </p>
+</div>
+<div>
+<p class="label-sm text-secondary mb-6">Our Daily Commitment</p>
+<h2 class="text-4xl font-semibold mb-8">MISSION</h2>
+<p class="text-lg lg:text-xl text-on-surface-variant leading-relaxed">
+                        To harness the passion and purpose of youth to take part in their communities, bringing change to current challenges faced by girls in marginalized communities and vulnerable children in remote areas through education resources, emotional support, partnerships, and advocacy.
+                    </p>
+<div class="mt-10 p-8 bg-secondary-fixed/20 rounded-xl">
+<p class="font-medium text-on-secondary-container">
+                            Driving lasting impact and positive change in the communities and beyond through innovative programs and meaningful collaborations.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Focus Areas Section -->
+<section class="py-24 lg:py-32 px-6 lg:px-10 bg-on-primary-fixed text-on-primary">
+<div class="max-w-[1440px] mx-auto grid lg:grid-cols-2 gap-16 items-center">
+<div class="relative order-2 lg:order-1">
+<div class="asymmetric-clip-alt aspect-[5/4] bg-surface-container overflow-hidden">
+<img alt="Focus Areas" class="w-full h-full object-cover" src="Images/FA.png"/>
+</div>
+<div class="absolute -bottom-10 -right-10 w-48 h-48 bg-on-tertiary-container/20 rounded-full blur-3xl"></div>
+</div>
+<div class="order-1 lg:order-2">
+<p class="label-sm text-on-tertiary-container mb-6">Strategic Impact</p>
+<h2 class="text-5xl font-bold mb-12">FOCUS AREAS</h2>
+<ul class="space-y-8">
+<li class="flex gap-4 group">
+<span class="text-secondary-fixed text-xl pt-1">/01</span>
+<p class="text-lg lg:text-xl leading-relaxed text-surface-container-high group-hover:text-white transition-colors">Globally educate for access and opportunities for children and adolescents from underprivileged backgrounds.</p>
+</li>
+<li class="flex gap-4 group">
+<span class="text-secondary-fixed text-xl pt-1">/02</span>
+<p class="text-lg lg:text-xl leading-relaxed text-surface-container-high group-hover:text-white transition-colors">Empowering youth in self-development.</p>
+</li>
+<li class="flex gap-4 group">
+<span class="text-secondary-fixed text-xl pt-1">/03</span>
+<p class="text-lg lg:text-xl leading-relaxed text-surface-container-high group-hover:text-white transition-colors">Mental health awareness to make communities aware.</p>
+</li>
+<li class="flex gap-4 group">
+<span class="text-secondary-fixed text-xl pt-1">/04</span>
+<p class="text-lg lg:text-xl leading-relaxed text-surface-container-high group-hover:text-white transition-colors">Adolescent sexual health to address teenage pregnancy and dropout.</p>
+</li>
+</ul>
+<button class="mt-12 px-8 py-4 bg-secondary text-on-secondary label-sm hover:bg-secondary-fixed-dim hover:text-on-secondary-fixed transition-all rounded-sm">
+                        LEARN MORE
+                    </button>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="py-24 lg:py-32 border-b border-outline-variant">
+<div class="max-w-[1440px] mx-auto px-6 lg:px-10 grid md:grid-cols-3 gap-12 lg:gap-24">
+<div class="text-center md:text-left">
+<span class="text-7xl lg:text-8xl font-bold tracking-tighter text-primary">0</span>
+<p class="label-sm mt-4 text-on-surface-variant">years since our journey began</p>
+</div>
+<div class="text-center md:text-left">
+<span class="text-7xl lg:text-8xl font-bold tracking-tighter text-primary">0+</span>
+<p class="label-sm mt-4 text-on-surface-variant">our team grows per year</p>
+</div>
+<div class="text-center md:text-left">
+<span class="text-7xl lg:text-8xl font-bold tracking-tighter text-primary">0M</span>
+<p class="label-sm mt-4 text-on-surface-variant">lives have been impacted</p>
+</div>
+</div>
+</section>
+<!-- Get Involved Section -->
+<section class="py-24 lg:py-40 px-6 lg:px-10" id="contact">
+<div class="max-w-[1440px] mx-auto grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1">
+<div class="asymmetric-clip aspect-[4/3] overflow-hidden bg-surface-container-highest">
+<img alt="Get Involved" class="w-full h-full object-cover" src="Images/GI.jpg"/>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<p class="label-sm text-secondary mb-6">Take Action</p>
+<h2 class="text-4xl lg:text-5xl font-semibold mb-8">Get Involved</h2>
+<ul class="space-y-6 text-lg text-on-surface-variant leading-relaxed">
+<li class="flex gap-3"><i class="fas fa-hand-holding-heart mt-1 text-secondary"></i> Volunteer opportunities with students.</li>
+<li class="flex gap-3"><i class="fas fa-hands-helping mt-1 text-secondary"></i> Mentors and mentees in the community.</li>
+<li class="flex gap-3"><i class="fas fa-chart-line mt-1 text-secondary"></i> Support youth leadership and collaboration initiatives.</li>
+</ul>
+<button class="mt-10 px-8 py-4 bg-primary text-on-primary label-sm hover:bg-secondary transition-all rounded-sm">GET INVOLVED</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-surface py-12 lg:py-20 border-t border-outline-variant">
+<div class="max-w-[1440px] mx-auto px-6 lg:px-10 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-xl font-bold tracking-tighter">
+                PASSION &amp; PURPOSE
             </div>
-            <ul class="nav-links">
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="about.html">ABOUT</a></li>
-                <li><a href="ourwork.html">OUR WORK</a></li>
-                <li><a href="contact.html">CONTACT</a></li>
-            </ul>
-            <button class="donate-btn">DONATE</button>
-            <div class="burger">
-                <div class="line1"></div>
-                <div class="line2"></div>
-                <div class="line3"></div>
-            </div>
-        </nav>
-        <div class="hero" id="home">
-            <div class="hero-content">
-                <h1>Passion and Purpose</h1>
-                <h3>for Youth on <b>Global Development</b></h3>
-            </div>
-        </div>
-    </header>
+<div class="flex items-center gap-8 label-sm">
+<a class="hover:text-secondary transition-colors" href="#">FACEBOOK</a>
+<a class="hover:text-secondary transition-colors" href="#">INSTAGRAM</a>
+<a class="hover:text-secondary transition-colors" href="#">TWITTER</a>
+</div>
+<button class="label-sm group flex items-center gap-2" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                BACK TO TOP <i class="fas fa-arrow-up text-[10px] group-hover:-translate-y-1 transition-transform"></i>
+</button>
+</div>
+<div class="max-w-[1440px] mx-auto px-6 lg:px-10 mt-12 pt-8 border-t border-outline-variant/30 text-center">
+<p class="label-sm text-on-surface-variant text-[10px]">© 2024 PASSION AND PURPOSE FOR YOUTH ON GLOBAL DEVELOPMENT. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<script>
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1
+        };
 
-    <main>
-        <section id="what-we-do" class="what-we-do section-padding">
-            <h2>OUR WORK</h2>
-            <div class="cards-container">
-                <div class="card card-small animate-on-scroll">
-                    <img src="Images/WD1.jpg" alt="Youth in Action">
-                    <h3>Equitable Education Access</h3>
-                    <p>Brief description of empowering youth initiatives.</p>
-                    <button class="card-btn">Read More</button>
-                </div>
-                <div class="card card-small animate-on-scroll">
-                    <img src="Images/WD2.jpg" alt="Youth for Development">
-                    <h3>Youth Empowerment & Leadership</h3>
-                    <p>Short description here.</p>
-                    <button class="card-btn">Read More</button>
-                </div>
-                <div class="card card-small animate-on-scroll">
-                    <img src="Images/WD3.jpg" alt="Mental Health Awareness">
-                    <h3>Mental Health Awareness & Psychosocial Support</h3>
-                    <p>Short description here.</p>
-                    <button class="card-btn">Read More</button>
-                </div>
-                <!--<div class="card card-small card-center animate-on-scroll">
-                    <img src="https://via.placeholder.com/300x200/DA70D6/FFFFFF?text=Youth+Self-Development" alt="Youth Self-Development">
-                    <h3>Youth Self-Development</h3>
-                    <p>Short description here.</p>
-                    <button class="card-btn">Read More</button>
-                </div>-->
-            </div>
-        </section>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('translate-y-10');
+                }
+            });
+        }, observerOptions);
 
-        <section class="vision section-padding" id="about">
-            <h2>VISION</h2>
-            <p class="vision-text animate-on-scroll">To maximize the potential of Youth to drive the transformative change in their communities through education ensuring every boy and girl has equal access to education, retention and completion. Support Menstrual hygiene and well-being especially for a girl child fostering communities where every Child has access to quality learning and holistic wellbeing.</p>
-        </section>
+        // Add reveal classes to sections
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
 
-        <section class="mission section-padding">
-            <h2>MISSION</h2>
-            <p class="mission-text animate-on-scroll">To harness the passion and purpose of youth to be able to take part in their communities bringing change to current challenges faced by girls in marginalized communities and Vulnerable Children in remote areas by providing Education resources to ensure access consistent schooling and emotional support through innovative programs, partnerships and advocacy. Driving lasting impact and positive change in the communities and beyond.</p>
-        </section>
-
-        <section class="focus-areas section-padding">
-            <div class="focus-content">
-                <div class="focus-image-container animate-on-scroll">
-                    <div class="focus-image-shape">
-                        <img src="Images/FA.png" alt="Focus Areas">
-                    </div>
-                </div>
-                <div class="focus-text animate-on-scroll">
-                    <h2>FOCUS AREAS</h2>
-                    <ul>
-                        <li><i class="fas fa-check-circle"></i> Globally Educate for access and opportunities for children and adolescents from underprivileged backgrounds.</li>
-                        <li><i class="fas fa-check-circle"></i> Empowering youth in Self Development.</li>
-                        <li><i class="fas fa-check-circle"></i> Mental Health Awareness to make the communities aware.</li>
-                        <li><i class="fas fa-check-circle"></i> Adolescent Sexual Health to address teenage pregnancy and drop out.</li>
-                    </ul>
-                    <button class="btn-primary">Learn more</button>
-                </div>
-            </div>
-        </section>
-
-        <section class="stats section-padding">
-            <div class="stat-item animate-on-scroll">
-                <span class="stat-number">0</span>
-                <p class="stat-label">years since our journey began</p>
-            </div>
-            <div class="stat-item animate-on-scroll">
-                <span class="stat-number">0+</span>
-                <p class="stat-label">our team grow per year</p>
-            </div>
-            <div class="stat-item animate-on-scroll">
-                <span class="stat-number">0M</span>
-                <p class="stat-label">lives have been impacted</p>
-            </div>
-        </section>
-
-        <section class="get-involved section-padding" id="contact">
-            <div class="get-involved-content">
-                <div class="get-involved-image animate-on-scroll">
-                    <img src="Images/GI.jpg" alt="Get Involved">
-                </div>
-                <div class="get-involved-text animate-on-scroll">
-                    <h2>Get Involved</h2>
-                    <ul>
-                        <li><i class="fas fa-hand-holding-heart"></i> Volunteer opportunities with students.</li>
-                        <li><i class="fas fa-hands-helping"></i> Mentors and mentees in the community.</li>
-                        <li><i class="fas fa-chart-line"></i> Support youth leadership and collaboration initiatives.</li>
-                    </ul>
-                    <button class="btn-primary">Get Involved</button>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="social-icons">
-            <a href="#"><i class="fab fa-facebook-f"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
-            <a href="#"><i class="fab fa-twitter"></i></a>
-        </div>
-        <button class="back-to-top" onclick="scrollToTop()">BACK TO TOP</button>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+        // Mobile menu toggle logic
+        const menuBtn = document.querySelector('.lg\\:hidden');
+        menuBtn.addEventListener('click', () => {
+            // Simplified logic for this component
+            console.log('Toggle Menu');
+        });
+    </script>
+</body></html>
